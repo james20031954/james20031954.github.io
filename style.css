@@ -1,0 +1,17 @@
+:root{--purple:#4B1D8F;--tint:#F1ECFA;--ink:#1E1630;--white:#fff;--line:#D9CDEF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:18px/1.6 "Source Sans 3",sans-serif;color:var(--ink);background:var(--white)}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.15}
+a{color:var(--purple)}
+.wrap{max-width:860px;margin:auto;padding:0 22px}
+header{background:var(--purple);color:var(--white);padding:64px 0 56px}
+header h1{font-size:clamp(2.2rem,7vw,3.8rem);margin-bottom:16px}
+header p{max-width:60ch}
+header a{color:var(--white);margin-right:20px;display:inline-block;margin-top:20px}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.8rem;color:var(--purple);margin-bottom:20px}
+h3{font-size:1.25rem;margin:24px 0 8px}
+img{max-width:100%;height:auto;border:1px solid var(--line);margin:12px 0}
+ul{padding-left:20px}
+.findings{background:var(--tint);padding:16px 20px 16px 38px;margin:14px 0}
+.card{border:1px solid var(--line);background:var(--tint);padding:4px 20px 18px;margin:16px 0}
