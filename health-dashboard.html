@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Monitor Dashboard | Onowuzou James</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Health Monitor Dashboard</h1>
+    <p>Patient visits, illness patterns and waiting times, 2025–2026. Simulated data.</p>
+    <a href="index.html">Back to home</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>Aim</h2>
+    <p>To turn patient visit records into clear insights on illness patterns and waiting times.</p>
+    <h2>Objectives</h2>
+    <ul>
+      <li>Identify the most common illnesses</li>
+      <li>Show how malaria changes across the months</li>
+      <li>Measure waiting times and compare facilities</li>
+      <li>Describe visits by age group</li>
+      <li>Present the results in a Power BI dashboard</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What I did</h2>
+    <p>I simulated 6,000 patient visits in Python, loaded them into MySQL, explored them with SQL and built a star-schema dashboard in Power BI. The seasonal patterns were built into the data.</p>
+    <img src="https://raw.githubusercontent.com/james20031954/health-monitor-dashboard/main/health_dashboard.png" alt="Power BI dashboard showing patient visits, waiting times and illnesses" style="max-width:100%;height:auto">
+  </section>
+
+  <section>
+    <h2>Key findings</h2>
+    <ul class="findings">
+      <li>Malaria was 26.7% of all visits, about 37% from June to September</li>
+      <li>Average waiting time was 62.9 minutes</li>
+      <li>52.6% of patients waited more than an hour</li>
+    </ul>
+    <p><a href="https://github.com/james20031954/health-monitor-dashboard">View the code and files on GitHub</a></p>
+  </section>
+</main>
+</body>
+</html>
