@@ -15,3 +15,28 @@ img{max-width:100%;height:auto;border:1px solid var(--line);margin:12px 0}
 ul{padding-left:20px}
 .findings{background:var(--tint);padding:16px 20px 16px 38px;margin:14px 0}
 .card{border:1px solid var(--line);background:var(--tint);padding:4px 20px 18px;margin:16px 0}
+/* Extra style */
+html { scroll-behavior: smooth; }
+header {
+  background: linear-gradient(135deg, #2E1065, #6D28D9, #9333EA);
+  color: #fff;
+  text-align: center;
+}
+header p { margin-left: auto; margin-right: auto; }
+header a {
+  display: inline-block; margin: 12px 6px 0; padding: 8px 20px;
+  border: 2px solid #fff; border-radius: 30px;
+  color: #fff; text-decoration: none; transition: .2s;
+}
+header a:hover { background: #fff; color: #4B1D8F; }
+.card {
+  background: #fff; border: 1px solid #E5DAF8; border-left: 6px solid #7C3AED;
+  border-radius: 12px; padding: 18px 22px; margin-bottom: 18px;
+  transition: transform .2s, box-shadow .2s;
+}
+.card h3 { margin-top: 0; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(75,29,143,.18); }
+section h2::after {
+  content: ""; display: block; width: 56px; height: 4px;
+  margin-top: 6px; border-radius: 4px; background: #9333EA;
+}
