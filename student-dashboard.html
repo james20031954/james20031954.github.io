@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Early-Warning Dashboard (Mathematics) | Onowuzou James</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><h1>Student Early-Warning Dashboard (Mathematics)</h1><a href="index.html">Back to home</a></div></header>
+<main class="wrap">
+<section>
+<h2>Aim</h2>
+<p>To identify students at risk of failing early enough for teachers to support them.</p><h2>Objectives</h2><ul><li>Test whether the first test score predicts failure</li><li>Compare fail rates by weekly study time</li><li>List the students who need support</li><li>Present the results in a Power BI dashboard</li></ul>
+</section>
+<section>
+<h2>The problem</h2>
+<p>Teachers often learn that a student is failing only when final results are out. This project asks whether the first test can give an earlier warning.</p>
+</section>
+<section>
+<h2>Data</h2>
+<p>UCI Student Performance dataset (Cortez, 2008, CC BY 4.0): 395 Mathematics records from two Portuguese secondary schools. Grades are out of 20 and below 10 is a fail.</p>
+</section>
+<section>
+<h2>Method</h2>
+<ol><li><strong>Python (pandas):</strong> added a student ID, a risk flag (first score below 10) and a pass or fail result.</li><li><strong>Python and MySQL:</strong> loaded ten columns for all 395 students into a database.</li><li><strong>SQL:</strong> counted students and compared fail rates by risk flag and study time.</li><li><strong>Power BI:</strong> created measures, charts and a list of at-risk students.</li></ol>
+</section>
+<section>
+<h2>Dashboard</h2>
+<img src="https://raw.githubusercontent.com/james20031954/student-early-warning/main/Dashboard.jpg" alt="Student early-warning dashboard" style="max-width:100%;height:auto">
+</section>
+<section>
+<h2>Findings report</h2>
+<h3>73% of flagged students failed, against 10% of the others</h3><p><strong>Why it matters:</strong> The first test gives teachers time to act<br><strong>How I found it:</strong> Compared final results of the two groups<br><strong>Chart used:</strong> Column chart of fail rate by risk flag: two bars make the gap clear</p><h3>The flag caught 80% of all failures (104 of 130)</h3><p><strong>Why it matters:</strong> It shows how many struggling students would be found<br><strong>How I found it:</strong> Divided flagged failures by all failures<br><strong>Chart used:</strong> Card: one headline figure</p><h3>Fail rate was about 25% for students studying over 5 hours a week, against 35% for the rest</h3><p><strong>Why it matters:</strong> Study support may be worth offering<br><strong>How I found it:</strong> Compared fail rates across four study-time bands<br><strong>Chart used:</strong> Column chart by study band</p>
+</section>
+<section>
+<h2>Recommendation</h2>
+<p>Give extra support to students scoring below 10 in the first test, and review their progress after the second test.</p><h2>Limitations</h2><ul><li>38 flagged students still passed, and 26 unflagged students failed.</li><li>The study-time link does not prove cause, and the over-10-hours group has only 27 students.</li><li>The data is from Portugal, so the rule should be tested on local records before use.</li></ul><p><a href="https://github.com/james20031954/student-early-warning">View the code and files on GitHub</a></p>
+</section>
+</main>
+</body>
+</html>
