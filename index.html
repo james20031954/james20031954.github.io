@@ -6,6 +6,49 @@
 <title>Onowuzou James Oruarooghene | Data Analyst</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+body { background: #F7F3FF; position: relative; overflow-x: hidden; }
+body::before {
+  content: ""; position: fixed; inset: -20%; z-index: -1;
+  background:
+    radial-gradient(circle at 15% 30%, #DCCBFF 0, transparent 30%),
+    radial-gradient(circle at 85% 60%, #FBD5F0 0, transparent 30%),
+    radial-gradient(circle at 45% 90%, #CFE0FF 0, transparent 30%);
+  animation: drift 14s ease-in-out infinite alternate;
+}
+header {
+  background: linear-gradient(120deg, #2E1065, #6D28D9, #C026D3, #4C1D95);
+  background-size: 300% 300%; animation: flow 10s ease infinite;
+  color: #fff; text-align: center;
+}
+header p { margin-left: auto; margin-right: auto; }
+header a { color: #fff; margin: 0 10px; }
+header img { animation: float 4s ease-in-out infinite; }
+section h2 { color: #4B1D8F; }
+.card {
+  background: #fff; border-left: 6px solid #7C3AED; border-radius: 14px;
+  padding: 18px 22px; margin-bottom: 18px;
+  box-shadow: 0 6px 18px rgba(75,29,143,.10); transition: transform .25s;
+}
+.card:hover { transform: translateY(-6px) scale(1.01); }
+.reveal { opacity: 0; transform: translateY(30px); transition: .7s ease; }
+.reveal.show { opacity: 1; transform: none; }
+.reveal.show.card:hover { transform: translateY(-6px) scale(1.01); }
+@keyframes flow { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes drift { to { transform: translate(8%, -6%) scale(1.1); } }
+@keyframes float { 50% { transform: translateY(-10px); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var watcher = new IntersectionObserver(function (items) {
+    items.forEach(function (i) { if (i.isIntersecting) i.target.classList.add("show"); });
+  });
+  document.querySelectorAll("section h2, section ul, .card").forEach(function (el) {
+    el.classList.add("reveal"); watcher.observe(el);
+  });
+});
+</script>
 </head>
 <body>
 <header>
